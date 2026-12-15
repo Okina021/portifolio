@@ -1,0 +1,71 @@
+<header id="inicio">
+  <a class="logo" href="#inicio">ga<span>.</span></a>
+  <nav><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a></nav>
+  <a class="outline" [href]="github">GitHub ↗</a>
+</header>
+<main>
+<section id="sobre">
+  <div class="intro">
+    <small><b></b> OLÁ, EU SOU</small>
+    <h1>Gustavo<br>Amaral<span>.</span></h1>
+    <p>Sou programador e gosto de criar experiências para a web com código, design e um toque de movimento.</p>
+    <a class="cta" href="#projetos">Ver projetos <i>↓</i></a>
+  </div>
+  <svg viewBox="0 0 500 470" aria-hidden="true" fill="#fff9e9" stroke="#201f1c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+      <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#201f1c" stroke="none"/></pattern>
+      <path id="star" d="M0 -30 Q3 -3 24 0 Q3 3 0 30 Q-3 3 -24 0 Q-3 -3 0 -30Z"/>
+    </defs>
+    <circle cx="253" cy="235" r="189" fill="#ff6539" stroke="none"/>
+    <ellipse cx="252" cy="409" rx="190" ry="19" stroke="none" fill="url(#dots)"/>
+    <g class="float">
+      <path fill="none" d="M342 280 C510 248 349 380 436 368 S471 438 321 383"/>
+      <g transform="rotate(-7 250 230)">
+        <path fill="#c7bda9" d="M145 290H367V345L320 363H145Z"/>
+        <path d="M138 301H320V363H138Z"/>
+        <path fill="#d7cdb8" d="M122 82L208 70H369Q394 70 394 96V285Q394 303 374 306L319 320Z"/>
+        <rect x="101" y="82" width="241" height="238" rx="24"/>
+        <rect x="119" y="101" width="205" height="163" rx="25" fill="#c7bda9"/>
+        <rect x="126" y="109" width="195" height="152" rx="24" fill="#242421"/>
+        <path stroke="#55544d" fill="none" d="M140 150Q140 123 161 123H195"/>
+        <g stroke="#fff9e9" stroke-width="11">
+          <path class="eyes" d="M192 157V178 M251 157V178"/>
+          <path fill="none" stroke-width="8" d="M194 205Q221 236 249 205"/>
+        </g>
+        <path stroke="#ff774b" stroke-width="7" d="M161 194h12 M270 194h12"/>
+        <circle cx="135" cy="291" r="8" fill="#ff6539"/>
+        <path d="M241 291H314 M355 120v57 M367 117v57 M379 114v57"/>
+        <path fill="#d7cdb8" d="M78 371L336 365L346 388V404H70V389Z"/>
+        <path d="M70 389L113 343H310L346 388Z"/>
+        <path stroke-width="6" d="M116 356h183 M104 369h205" stroke-dasharray="9 10"/>
+        <path d="M166 380h80"/>
+      </g>
+    </g>
+    <use href="#star" x="80" y="78" class="spark"/>
+    <use href="#star" x="424" y="228"/>
+    <use href="#star" transform="translate(39 293) scale(.65)" fill="#201f1c"/>
+    <path d="M373 42l12 -23 M399 56l25 -17 M412 79l26 -3"/>
+  </svg>
+</section>
+<section id="projetos">
+  <h2><span>✳</span> Projetos</h2>
+  <div class="cards">
+    <article>
+      <div class="demo palette">
+        @for (color of colors(); track $index) {
+          <div [style.background]="color"><code>{{color}}</code></div>
+        }
+      </div>
+      <h3>Gerador de paletas</h3>
+      <button (click)="roll()">Gerar cores ↻</button>
+    </article>
+    <article>
+      <div class="demo clock">{{time()}}</div>
+      <h3>Cronômetro</h3>
+      <button (click)="toggle()">{{running() ? 'Pausar' : 'Iniciar'}}</button>
+      <button (click)="reset()">Zerar</button>
+    </article>
+  </div>
+</section>
+</main>
+<footer>© Gustavo Amaral <a href="#inicio">Voltar ao topo ↑</a></footer>

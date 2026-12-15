@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "projects": {
+    "portfolio": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "styles": ["src/styles.css"],
+            "tsConfig": "tsconfig.json",
+            "outputPath": "dist/portfolio"
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {"buildTarget": "portfolio:build"}
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": "e72a5820-86a6-4662-a1d4-0d0506637be3"
+  }
+}

@@ -1,0 +1,64 @@
+@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:auto;width:min(86%,1140px);background:#faf7ef;color:#201f1c;font:600 16px 'Manrope Variable',sans-serif}
+header,nav,footer,.cta,small{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid}
+nav{gap:40px}
+a{color:inherit;text-decoration:none;font-weight:800}
+nav a:hover,footer a:hover{color:#bd421d}
+.logo{font-size:38px;letter-spacing:-3px;line-height:1;padding-bottom:8px}
+span{color:#ff6032}
+.outline,button,.cta{border:2px solid #201f1c;border-radius:12px;padding:11px 21px;transition:.2s}
+button{cursor:pointer;background:transparent;color:inherit;font:inherit}
+button:hover,.outline:hover{background:#201f1c;color:white}
+#sobre{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(60px,6vw,95px) 0}
+small{font:500 14px 'IBM Plex Mono',monospace;letter-spacing:2px;gap:12px}
+b{width:34px;height:3px;background:#ff6032}
+h1{font-size:clamp(65px,8.6vw,119px);line-height:.94;letter-spacing:-.079em;margin:22px 0 27px}
+p{color:#514f49;font-size:clamp(17px,1.45vw,20px);line-height:1.6;max-width:455px;width:94%;margin:0 0 32px;font-weight:500}
+.cta{width:fit-content;gap:32px;padding:14px 24px;background:#ff693d;box-shadow:4px 4px #201f1c}
+i{font:24px Arial}
+.cta:hover{transform:translate(3px,3px);box-shadow:1px 1px}
+svg{width:100%;overflow:visible}
+#projetos,footer{border-top:1px solid}
+#projetos{padding:44px 0 80px}
+h2{font-size:clamp(38px,4vw,58px);letter-spacing:-.06em;margin:0 0 32px}
+h2 span{display:inline-block;animation:spin 18s linear infinite}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+article{border:2px solid;border-radius:20px;padding:16px;background:#fffcf6;box-shadow:4px 4px}
+.demo{height:210px;display:flex;border-radius:10px;overflow:hidden}
+.palette div{flex:1;display:grid;place-items:end center;padding-bottom:16px;transition:background .4s}
+code{font-size:clamp(9px,1vw,14px);background:#fff9e9;padding:3px;border-radius:4px}
+.clock{align-items:center;justify-content:center;background:#22221f;color:#ff8358;font:500 clamp(32px,5vw,64px) 'IBM Plex Mono',monospace}
+h3{font-size:24px;letter-spacing:-1px;margin:20px 0 14px}
+footer{font-size:14px}
+.intro{animation:enter .7s ease-out}
+.float{animation:float 4s ease-in-out infinite}
+.eyes,.spark{transform-origin:center;transform-box:fill-box}
+.eyes{animation:blink 4s infinite}
+.spark{animation:spin 9s linear infinite}
+@keyframes blink{0%,43%,49%,100%{transform:scaleY(1)}46%{transform:scaleY(.05)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes enter{from{opacity:0;transform:translateY(20px)}}
+@media(max-width:760px){
+  header{padding:16px 0;font-size:14px}
+  nav{gap:14px}
+  .outline{padding:8px 10px}
+  #sobre,.cards{grid-template-columns:100%}
+  #sobre{padding:44px 0 24px;gap:30px}
+  h1{font-size:min(18vw,95px)}
+  svg{max-width:410px;margin:auto}
+  p{width:100%}
+  .clock{font-size:9vw}
+  article{padding:10px}
+  .demo{height:155px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}
